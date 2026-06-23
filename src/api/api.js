@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-    baseURL:'http://10.87.169.111:8000'
+    baseURL:'http://10.87.169.40:8000'
 });
 
 export default api;
